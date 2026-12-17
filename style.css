@@ -422,3 +422,29 @@ body.dark-mode textarea {
 #backToTop:hover {
     background-color: #805238;
 }
+
+/* Sticky WhatsApp Button */
+.whatsapp-button {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 55px;
+    height: 55px;
+    background-color: #25D366;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+    transition: transform 0.3s ease;
+}
+
+.whatsapp-button img {
+    width: 32px;
+    height: 32px;
+}
+
+.whatsapp-button:hover {
+    transform: scale(1.1);
+}
